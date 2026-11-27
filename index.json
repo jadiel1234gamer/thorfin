@@ -1,0 +1,24 @@
+{
+    "schema": 1,
+    "author": "jadiel1234gamer",
+    "presets": [
+        {
+            "id": "thorfinn",
+            "name": "thorfinn",
+            "description": "thorfinn",
+            "version": "1.0.0",
+            "configVersion": 34,
+            "path": "presets/thorfinn",
+            "updatedAt": "2026-11-27T01:44:31Z",
+            "wallpaper": "presets/thorfinn/wallpaper.jpg",
+            "screenshots": [
+                "presets/thorfinn/screenshots/1-f9edfffd.png",
+                "presets/thorfinn/screenshots/2-d00e42e5.png",
+                "presets/thorfinn/screenshots/3-ea65f1c3.png",
+                "presets/thorfinn/screenshots/4-6e8dd3dd.png",
+                "presets/thorfinn/screenshots/5-5c8fff32.png",
+                "presets/thorfinn/screenshots/6-9e00999f.png"
+            ]
+        }
+    ]
+}

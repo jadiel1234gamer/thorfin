@@ -1,0 +1,25 @@
+{
+    "schema": 1,
+    "name": "thorfinn",
+    "author": "jadiel1234gamer",
+    "description": "thorfinn",
+    "version": "1.0.0",
+    "configVersion": 34,
+    "config": "config.json",
+    "screenshots": [
+        "screenshots/1-f9edfffd.png",
+        "screenshots/2-d00e42e5.png",
+        "screenshots/3-ea65f1c3.png",
+        "screenshots/4-6e8dd3dd.png",
+        "screenshots/5-5c8fff32.png",
+        "screenshots/6-9e00999f.png"
+    ],
+    "changelog": [
+        {
+            "version": "1.0.0",
+            "date": "2026-11-26",
+            "notes": "First release."
+        }
+    ],
+    "wallpaper": "wallpaper.jpg"
+}
